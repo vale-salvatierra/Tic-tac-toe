@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/custom.css">
+    <title>ToTiTo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poetsen+One&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+
+<body class="bgTotito" id="background">
+<div class="container justify-content-center align-middle">
+    <h1 class="text-center poetsen-one-regular">PLAY</h1>
+    <div class="container d-flex justify-content-evenly fs-1">
+        <div class="container d-flex">
+            <p class="pt-4 press-start-2p-regular fs-3 mx-2 text-white">Turno</p>
+            <div class="poetsen-one-regular turno box text-white fs8">X</div>
+        </div>
+        
+        <button class="btn press-start-2p-regular btnRes" id="btnRestart">Restart</button>
+    </div>
+    <div class="container containerTotito p-0">
+        <div class="row justify-content-center pt-5">
+            <div class="col-auto">
+                <div class="d-flex mt-0">
+                    <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white " id="1"></div>
+                    <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="2"></div>
+                    <div class="cuadro press-start-2p-regular text-center pt-3 px-4 fs8 text-white" id="3"></div>
+                </div>
+                    <div class="d-flex" >
+                        <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="4"></div>
+                        <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="5"></div>
+                        <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="6"></div>
+                    </div>
+                        <div class="d-flex">
+                            <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="7"></div>
+                            <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="8"></div>
+                            <div class="cuadro press-start-2p-regular text-center pt-4 fs8 text-white" id="9"></div>
+                        </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+    <div class="modal modalStyle" tabindex="-1"   id="xModal" tabindex="-1" >
+        <div class="modal-dialog">
+        <div class="modal-content modalContent fw-bold">
+            <div class="modal-header">
+            <h1 class="modal-title fs-1 ress-start-2p-regular" id="exampleModalLabel">El Ganador es:</h1>
+            <button type="button" class=" btn btn-close fw-bolder" data-bs-dismiss="modal" aria-label="Close" id="btnClosex"></button>
+            </div>
+            <div class="modal-body ">
+                <img id="modalImage" class="img-fluid" src="/assets/61Ms7R-Ew6L.jpg" alt="" style="max-width: 250px; max-height: 350px;">
+            </div>
+        </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="/app.js"></script>
+</body>
+</html>
